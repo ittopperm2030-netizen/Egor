@@ -1,0 +1,28 @@
+*{
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+ul{
+    display: flex;
+    dlign-items: center;
+    gap: 20px;
+  flex-wrap: wrap;
+}
+li a{
+    padding:20px 15px;
+    background: #ccc;
+    
+    text-decoration: none;
+}
+li a:hover{
+    background: #777;
+}
+
+
+#popug{
+  width: 400px;
+}
+
+#овен{
+  width: 400px;
+}
